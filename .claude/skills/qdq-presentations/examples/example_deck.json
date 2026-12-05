@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "Ejemplo — Formato qdq (datos ficticios)",
+    "agenda": [
+      {"text": "Overview"},
+      {"text": "Financials: performance to date"},
+      {"text": "Monthly business performance", "children": ["OKRs", "Sales overview", "Churn & NPS"]},
+      {"text": "Back up"}
+    ]
+  },
+  "slides": [
+    {"layout": "cover", "title": "Business\nReview", "date": "01.01.2027"},
+
+    {"layout": "index", "active": 0},
+
+    {"layout": "columns", "title": "Month Overview",
+     "columns": [
+       {"heading": "Organization", "bullets": [
+         "Headcount in the sales team grew by **20%** month over month.",
+         "New territory model is **in pilot** in two regions.",
+         "Restructuring timetable confirmed for Q1."]},
+       {"heading": "Finance", "bullets": [
+         "EBITDA reached **€XXk**, above forecast and prior year.",
+         "Savings in personnel and marketing partly offset pressure on revenue."]},
+       {"heading": "Business", "bullets": [
+         "Sales recovered towards previous levels but remain below budget.",
+         "Churn rose to **X.X%**, driven by seasonal cancellations.",
+         "Customer NPS recovered across both segments."]}
+     ]},
+
+    {"layout": "index", "active": 1},
+
+    {"layout": "media_text", "title": "P&L Group",
+     "subtitle": "EBITDA of XXk€, better than forecast and last year",
+     "media": {"type": "table", "style": "finance",
+       "groups": [{"text": "", "span": 1}, {"text": "Result", "span": 1}, {"text": "Comparatives", "span": 6}],
+       "columns": [
+         {"header": "Group P&L ('000s)"}, {"header": "Sep'26"}, {"header": "FCT"}, {"header": "('000s)"},
+         {"header": "%"}, {"header": "Sep'25"}, {"header": "('000s)"}, {"header": "%"}],
+       "highlight_cols": [1],
+       "variance_cols": [3, 4, 6, 7],
+       "bold_rows": [2, 8],
+       "rows": [
+         ["Revenue", "1,000", "1,020", "(20)", "-2%", "1,500", "(500)", "-33%"],
+         ["External production costs", "(250)", "(240)", "(10)", "-4%", "(450)", "200", "44%"],
+         ["Gross margin", "750", "780", "(30)", "-4%", "1,050", "(300)", "-29%"],
+         ["Personnel expenses", "(600)", "(680)", "80", "12%", "(850)", "250", "29%"],
+         ["Commercial", "(90)", "(70)", "(20)", "-29%", "(130)", "40", "31%"],
+         ["Marketing", "(20)", "(50)", "30", "60%", "(120)", "100", "83%"],
+         ["Others", "(90)", "(95)", "5", "5%", "(80)", "(10)", "-13%"],
+         ["Bad debt", "(20)", "(40)", "20", "50%", "(35)", "15", "43%"],
+         ["Normalized EBITDA", "30", "(45)", "75", "167%", "20", "10", "50%"]
+       ]},
+     "bullets": [
+       "Gross margin slightly below forecast: **-4%** versus plan.",
+       "Personnel expenses below forecast, mainly due to FTE count.",
+       "Commercial expenses above forecast (new sales pilot).",
+       "Marketing SEM spend lower than forecast."
+     ],
+     "media_ratio": 0.62},
+
+    {"layout": "media_text", "title": "Revenue evolution",
+     "subtitle": "Growth concentrated in the second half",
+     "media": {"type": "chart", "kind": "line",
+       "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+       "series": [
+         {"name": "Direct billing", "values": [6.8, 7.0, 7.1, 7.3, 7.4, 7.6, 7.7, 7.8, 7.8]},
+         {"name": "Funds", "values": [5.3, 5.2, 4.8, 4.3, 3.7, 3.0, 2.7, 2.3, 2.1]}],
+       "labels": true, "number_format": "0.0"},
+     "bullets": [
+       "Direct billing keeps a **steady upward trend** since January.",
+       "Funds-related clients decrease as renewals reach the end of the subsidised period."
+     ]},
+
+    {"layout": "media_text", "title": "EBITDA bridge",
+     "subtitle": "Better than previous month due to lower bad debt and costs",
+     "media": {"type": "chart", "kind": "bridge", "number_format": "0",
+       "steps": [
+         {"label": "EBITDA Aug", "value": 76, "total": true},
+         {"label": "Gross margin", "value": -25},
+         {"label": "Personnel", "value": -2},
+         {"label": "Marketing", "value": -9},
+         {"label": "Other costs", "value": 7},
+         {"label": "Bad debt", "value": 21},
+         {"label": "EBITDA Sep", "value": 68, "total": true}]},
+     "bullets": [
+       "Gross margin down on lower revenue; margin % stable.",
+       "Lower bad debt accrual added **+21k**."
+     ], "media_ratio": 0.62},
+
+    {"layout": "media_text", "title": "Customer mix",
+     "subtitle": "Lost leads concentrated in records that could not be worked",
+     "media": [
+       {"type": "chart", "kind": "doughnut", "title": "Owned channels",
+        "categories": ["Unworkable record", "Never got to talk", "Said no", "Postponed"],
+        "series": [{"name": "Share", "values": [0.48, 0.26, 0.18, 0.08]}], "number_format": "0%"},
+       {"type": "chart", "kind": "column", "title": "Leads by month",
+        "categories": ["Jun", "Jul", "Aug", "Sep"],
+        "series": [{"name": "Leads", "values": [335, 207, 126, 180]}], "labels": true}],
+     "media_height": 0.78,
+     "bullets": ["Prioritise record quality checks before assigning leads."],
+     "media_position": "top"},
+
+    {"layout": "media_text", "title": "Success stories",
+     "media": {"type": "table", "style": "lime", "font_size": 13,
+       "columns": [
+         {"header": "STAGE", "width": 1.3}, {"header": "RESULTS", "width": 1.3}, {"header": "BUSINESS VALUE", "width": 2.2}],
+       "rows": [
+         ["Customer prospecting", "N customers identified", "Selection of customers across sectors."],
+         ["Customer engagement", "N positive responses", "Collaboration with customer success."],
+         ["Interviews & production", "N interviews completed", "Authentic testimonials collected on site."],
+         ["Published stories", "N published", "Full-length interviews published online."]
+       ]}},
+
+    {"layout": "kpi_cards", "title": "Key account",
+     "pill": "Net revenue · March–September",
+     "cards": [
+       {"label": "March 2026", "value": "€100,000", "delta": "—", "delta_label": "No prior data\nfor comparison",
+        "rows": [{"kind": "up", "text": "1 new client"}, {"kind": "down", "text": "4 clients lost"}]},
+       {"label": "April 2026", "value": "€112,000", "delta": "+12.0%", "delta_label": "vs. March",
+        "rows": [{"kind": "up", "text": "0 new clients"}, {"kind": "down", "text": "1 client lost"}]},
+       {"label": "May 2026", "value": "€109,000", "delta": "-2.7%", "delta_label": "vs. April",
+        "rows": [{"kind": "up", "text": "1 new client"}, {"kind": "down", "text": "0 clients lost"}]},
+       {"label": "June 2026", "value": "€118,000", "delta": "+8.3%", "delta_label": "vs. May", "highlight": true, "tag": "Latest",
+        "rows": [{"kind": "up", "text": "1 new client"}, {"kind": "down", "text": "1 client lost"}]}
+     ],
+     "summary": [
+       {"icon": "€", "value": "€439,000", "label": "Cumulative revenue"},
+       {"icon": "+", "value": "3", "label": "New clients"},
+       {"icon": "−", "value": "6", "label": "Reported client losses"}],
+     "footnotes": ["Two accounts count as one loss.", "Three invoices awaiting payment."],
+     "bullets": [
+       "**Sales team change:** one sales rep has left the team.",
+       "**Account-based strategy:** commercial effort focused on a defined list of target accounts."]},
+
+    {"layout": "pills_columns", "title": "Market watch",
+     "columns": [
+       {"heading": "Market trends & AI opportunities", "paragraphs": [
+         "AI is transforming local search and digital marketing.",
+         "**AI-powered discovery:** the evolution from traditional search to AI-driven recommendations.",
+         "**Opportunity:** develop accessible, practical AI solutions for SMEs."]},
+       {"heading": "Technology providers", "paragraphs": [
+         "Exploring technologies to strengthen our offering.",
+         "**Provider A:** AI review management; commercial challenges remain.",
+         "**Provider B:** social media integration and co-marketing."]},
+       {"heading": "Industry peers", "paragraphs": [
+         "Sharing knowledge and exploring opportunities across the industry.",
+         {"text": "**Partner C:** migration agreement signed.", "box": true},
+         "**Partner D:** exchange of best practices."]}
+     ]},
+
+    {"layout": "media_callouts", "title": "Headcount evolution",
+     "media": [
+       {"type": "table", "style": "finance",
+        "columns": [{"header": "Area"}, {"header": "Jun"}, {"header": "Jul"}, {"header": "Aug"}, {"header": "Sep"}, {"header": "Dec (FCT)"}],
+        "highlight_cols": [5], "bold_rows": [3],
+        "rows": [["Sales", "29.7", "28.7", "26.7", "29.7", "27.7"],
+                 ["Operations", "89.6", "84.7", "84.8", "83.7", "58.7"],
+                 ["Other", "55.7", "59.7", "57.5", "58.6", "47.6"],
+                 ["Total group", "175.0", "173.1", "169.0", "172.0", "134.0"]]},
+       {"type": "chart", "kind": "line", "title": "Trend last months",
+        "categories": ["Jun", "Jul", "Aug", "Sep"],
+        "series": [{"name": "FTEs", "values": [175, 173.1, 169, 172]}], "labels": true, "y_min": 150, "y_max": 190}],
+     "media_weights": [1.25, 1],
+     "callouts": [
+       {"title": "Preparation status", "weight": 1.7, "bullets": [
+         "Technical report nearing completion.", "Independent expert confirms the economic grounds.",
+         "Clear linkage between economic, technical and organizational grounds."]},
+       {"title": "Next steps", "weight": 1, "bullets": [
+         "Complete technical and legal reports.", "Initial communication.", "First consultation meeting."]}]},
+
+    {"layout": "section", "title": "Churn, funds renewal & NPS"},
+
+    {"layout": "index", "active": 2},
+
+    {"layout": "media_text", "title": "NPS",
+     "media": {"type": "table", "style": "report", "title": "NPS: CUSTOMER LIFECYCLE",
+       "columns": [{"header": ""}, {"header": "Jul"}, {"header": "Aug"}, {"header": "Sep"}],
+       "section_rows": [0, 3], "bold_rows": [2, 5],
+       "rows": [["<1 year", "", "", ""], ["NPS n+3", "14", "25", "63"], ["Total", "20", "9", "40"],
+                [">1 year", "", "", ""], ["NPS n+3", "49", "22", "75"], ["Total", "45", "27", "69"]]},
+     "note": "*Customer lifecycle NPS recovered in September across both segments;* the recovery needs confirmation in the coming months.",
+     "media_ratio": 0.62,
+     "bullets": ["**40 points** for first-year customers.", "**69 points** for customers over one year."]},
+
+    {"layout": "media_text", "title": "Customer statistics communications",
+     "subtitle": "Turning performance data into customer value and long-term loyalty",
+     "media": {"type": "image", "path": "../assets/arrows-lime.png"},
+     "media_ratio": 0.28,
+     "blocks": [
+       {"heading": "DELIVERING VALUE BEYOND THE SERVICE", "text": "Website visits, customer enquiries and SEO rankings."},
+       {"heading": "VALUE-ADDED CONTENT", "text": "Customer success stories and tailored upselling recommendations."}],
+     "highlight": "OPEN RATE 60%"}
+  ]
+}
