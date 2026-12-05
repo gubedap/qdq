@@ -49,7 +49,7 @@ El PDF de referencia no es 100 % consistente (algunas diapositivas tienen logo m
 - Título siempre en 40 pt Bold, alineado a la izquierda y en minúscula/mayúscula normal (no todo en mayúsculas); es responsabilidad de quien escribe el JSON mantener títulos cortos.
 - Logo pequeño arriba a la derecha y pie con número en todas las diapositivas claras.
 - Las tablas de Excel pegadas como imagen del original pasan a ser tablas **nativas** con los mismos colores (cabecera morada, resultado lima, varianzas verde/rojo).
-- El pie conserva el texto original, incluido el año 2024 (configurable).
+- El pie conserva el texto original, pero con el año en curso en lugar de 2024 (configurable con `meta.footer_left`).
 
 ## Activos
 

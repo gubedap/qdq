@@ -15,6 +15,7 @@ La especificación completa de cada layout está en references/layouts.md.
 """
 from __future__ import annotations
 
+import datetime
 import json
 import math
 import re
@@ -69,7 +70,7 @@ CHART_COLORS = [NAVY, LIME_DARK, PURPLE_ACTIVE, MAGENTA, BROWN, DARK]
 SLIDE_W, SLIDE_H = 13.333, 7.5
 MX = 0.5                      # margen izquierdo
 CONTENT_R = 12.83             # borde derecho del contenido
-DEFAULT_FOOTER_LEFT = "© qdq, 2024. Todos los derechos reservados."
+DEFAULT_FOOTER_LEFT = f"© qdq, {datetime.date.today().year}. Todos los derechos reservados."  # año en curso
 DEFAULT_FOOTER_CENTER = "Tus clientes, cada vez más cerca."
 
 LAYOUTS = ["cover", "index", "section", "columns", "media_text",

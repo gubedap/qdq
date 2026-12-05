@@ -60,7 +60,7 @@ Para decks más cortos basta: portada → resumen → 3–6 diapositivas de cont
 
 ## Pie de página y fuente
 
-- El pie por defecto es el del original: `© qdq, 2024. Todos los derechos reservados.` · `Tus clientes, cada vez más cerca.` · nº de diapositiva. **Ojo: el original dice 2024.** Cámbialo con `meta.footer_left` si procede (p. ej. el año en curso) y confirma con el usuario.
+- El pie por defecto es `© qdq, <año en curso>. Todos los derechos reservados.` · `Tus clientes, cada vez más cerca.` · nº de diapositiva (el original decía 2024; ahora se calcula solo). Cámbialo con `meta.footer_left` si hace falta otro texto.
 - **DM Sans** (licencia OFL) va en `assets/fonts/`. El `.pptx` no la incrusta: quien lo abra debe instalarla (o usar Google Fonts). `render_preview.py` la instala automáticamente en el entorno de renderizado.
 
 ## Límites conocidos (di la verdad al usuario si le afectan)
